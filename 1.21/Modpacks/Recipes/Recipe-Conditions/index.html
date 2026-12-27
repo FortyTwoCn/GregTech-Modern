@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -53,7 +53,7 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -2588,6 +2588,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../Other-Topics/Content-Modification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Content Modification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../Other-Topics/Cover-Machine-Copy-Paste-Support/" class="md-nav__link">
         
   
@@ -2756,34 +2784,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../Other-Topics/Machine-Modification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Machine Modification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../Other-Topics/Modular-Items/" class="md-nav__link">
         
   
@@ -2852,6 +2852,14 @@
       
         
           
+        
+      
+        
+      
+        
+      
+        
+      
         
       
         
@@ -3018,6 +3026,118 @@
   
   
     <li class="md-nav__item">
+      <a href="../../Examples/Example_Coil_Multiblock/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Example Coil Multiblock
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Examples/Example_Steam_Multiblock/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Example Steam Multiblock
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Examples/Example_Turbine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Example Turbine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Examples/Greenhouse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Greenhouse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../Examples/Parallel-Hatch-Part/" class="md-nav__link">
         
   
@@ -3155,10 +3275,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_7_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_7_13" >
         
           
-          <label class="md-nav__link" for="__nav_3_7_9" id="__nav_3_7_9_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_7_13" id="__nav_3_7_13_label" tabindex="0">
             
   
   
@@ -3176,8 +3296,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_7_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_7_9">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_7_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_7_13">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -4928,7 +5048,7 @@
 <ul>
 <li>Biome: <code>.biome("namespace:biome_id")</code><ul>
 <li>Locks a recipe behind being inside a certain biome, works with any biome a pack has loaded. 
-For example, you could use <code>minecraft:plains</code>. We also have <code>biomeTag("minecraft:biome")</code>.</li>
+For example, you could use <code>minecraft:plains</code>. We also have <code>.biomeTag("minecraft:is_forest")</code>.</li>
 </ul>
 </li>
 <li>Dimension: <code>.dimension("namespace:dimension_id")</code><ul>
@@ -4949,13 +5069,13 @@ For example, you could use <code>minecraft:plains</code>. We also have <code>bio
 <li>Adjacent Fluids: <code>.adjacentFluids("namespace:fluid_id", ...)</code><ul>
 <li>You can pass any amount of fluids into the array. Moreover, any fluid passed into the array will make the recipe require a full source block touching the machine.</li>
 <li>For example, you could use <code>.adjacentFluids("minecraft:water", "minecraft:lava")</code> to make a recipe require BOTH a water source and a lava source next to the machine.</li>
-<li>We also have <code>.adjacentFluidTag("forge:water", "forge:lava")</code>, which does the same, but allows fluid <em>tags</em> to be used.</li>
+<li>We also have <code>.adjacentFluidTag(["minecraft:water", "minecraft:lava"])</code>, which does the same, but allows fluid <em>tags</em> to be used.</li>
 </ul>
 </li>
 <li>Adjacent Blocks: <code>.adjacentBlocks("namespace:block_id", ...)</code><ul>
 <li>Much like the fluid condition, you can pass blocks into the array that lock the recipe behind needing the machine to touch these blocks.</li>
 <li>For example, you could use <code>.adjacentBlocks("minecraft:stone", "minecraft:iron_block")</code> to make a recipe require a Stone block and a Block of Iron.</li>
-<li>We also have <code>.adjacentBlockTag("forge:stone", "forge:storage_blocks/iron")</code>, which does the same, but allows block <em>tags</em> to be used.</li>
+<li>We also have <code>.adjacentBlockTag(["c:stones", "c:storage_blocks/iron"])</code>, which does the same, but allows block <em>tags</em> to be used.</li>
 </ul>
 </li>
 <li>Thunder: <code>.thunder(float level)</code><ul>
@@ -5003,6 +5123,7 @@ For example, you could use <code>minecraft:plains</code>. We also have <code>bio
 </li>
 <li>Game Stages: <code>.gameStage("gamestage_id")</code><ul>
 <li>Locks a recipe behind a certain game stage.  </li>
+<li>This condition is currently not available on 1.21.1.</li>
 </ul>
 </li>
 <li>Odyssey Quests (Heracles): <code>.heraclesQuest("quest_id")</code><ul>

@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -53,7 +53,7 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -2521,6 +2521,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../Other-Topics/Content-Modification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Content Modification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../Other-Topics/Cover-Machine-Copy-Paste-Support/" class="md-nav__link">
         
   
@@ -2689,34 +2717,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../Other-Topics/Machine-Modification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Machine Modification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../Other-Topics/Modular-Items/" class="md-nav__link">
         
   
@@ -2785,6 +2785,14 @@
       
         
           
+        
+      
+        
+      
+        
+      
+        
+      
         
       
         
@@ -2951,6 +2959,118 @@
   
   
     <li class="md-nav__item">
+      <a href="../../Examples/Example_Coil_Multiblock/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Example Coil Multiblock
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Examples/Example_Steam_Multiblock/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Example Steam Multiblock
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Examples/Example_Turbine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Example Turbine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Examples/Greenhouse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Greenhouse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../Examples/Parallel-Hatch-Part/" class="md-nav__link">
         
   
@@ -3088,10 +3208,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_7_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_7_13" >
         
           
-          <label class="md-nav__link" for="__nav_3_7_9" id="__nav_3_7_9_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_7_13" id="__nav_3_7_13_label" tabindex="0">
             
   
   
@@ -3109,8 +3229,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_7_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_7_9">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_7_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_7_13">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -5351,8 +5471,12 @@ A few regexes for fixing all the MCMeta files is follows, run them in order:</p>
 <p>Previously, <code>handleRecipeInner</code> should return <code>null</code> when there's nothing left to process. This has been changed to requiring an empty list (e.g. the list of remaining ingredients). Returning <code>null</code> is now wrong and will crash (NPE).</p>
 <h2 id="empty-content-check-for-recipe-capabilities">Empty content check for recipe capabilities</h2>
 <p>As a recipe-matching optimization, input handlers whose <code>getTotalContentAmount()</code> returns <code>0</code> are now skipped during recipe handling. If your <code>RecipeCapability</code> has handlers that legitimately report a total content amount of <code>0</code> but can still satisfy a recipe (e.g. rate-based capabilities like computation/CWU, where nothing is "stored" but the handler can still provide), you must now override <code>RecipeCapability#skipEmptyContentCheck()</code> to return <code>true</code>, otherwise these capabilities will break (their handlers will never be run).</p>
-<h2 id="removal-of-marker-materials">Removal of marker materials</h2>
-<p>Marker materials have been removed. This means that a few utils related to colored items have been moved. All GT color values are now located in <code>GTValues.COLORS</code>, and getting a colored lens should now be done using the <code>forge:lenses/&lt;color&gt;</code> tags.</p>
+<h2 id="removal-of-marker-materials-and-null-material">Removal of marker materials and null material</h2>
+<ul>
+<li>Marker materials have been removed. This means that a few utils related to colored items have been moved. Use the <code>DyeColor</code> enum for colors, and use the <code>c:lenses/&lt;color&gt;</code> tags for lenses.</li>
+<li>The null material and null tag prefix have been removed. <code>material.isNull()</code>/<code>tagPrefix.isNull()</code> checks should be replaced with <code>material != null</code>/<code>tagPrefix != null</code>.</li>
+<li>Material entries can no longer be empty, and must always have a valid tag prefix and material.</li>
+</ul>
 <h2 id="filter-api-refactor">Filter API refactor</h2>
 <ul>
 <li>The API for using filters has changed:<ul>
@@ -5365,7 +5489,7 @@ A few regexes for fixing all the MCMeta files is follows, run them in order:</p>
 <h2 id="other-changes">Other Changes</h2>
 <ul>
 <li><code>BlastingRecipeBuilder</code>, <code>CampfireRecipeBuilder</code>, <code>SmeltingRecipeBuilder</code> and <code>SmokingRecipeBuilder</code> have been merged into <code>SimpleCookingRecipeBuilder</code><ul>
-<li>Example usage: <code>SimpleCookingRecipeBuilder.campfireCooking("cooking_chicken").input(new ItemStack(Items.CHICKEN)).output(new ItemStacks(Items.COOKED_CHICKEN)).cookingTime(100).experience(100).save(provider);</code></li>
+<li>Example usage: <code>SimpleCookingRecipeBuilder.campfireCooking(ExampleMod.id("cooking_chicken")).input(new ItemStack(Items.CHICKEN)).output(new ItemStack(Items.COOKED_CHICKEN)).cookingTime(100).experience(100).save(provider);</code></li>
 </ul>
 </li>
 <li><code>GTFluidImpl</code> has been merged into <code>GTFluid</code>, use <code>GTFluid.Flowing</code> and <code>GTFluid.Source</code> instead of <code>GTFluidImpl.Flowing</code> and <code>GTFluidImpl.Source</code>.</li>

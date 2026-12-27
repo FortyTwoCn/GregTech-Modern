@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../../../assets/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -53,7 +53,7 @@
     
       <link rel="stylesheet" href="../../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -2501,6 +2501,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../Modpacks/Other-Topics/Content-Modification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Content Modification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../Modpacks/Other-Topics/Cover-Machine-Copy-Paste-Support/" class="md-nav__link">
         
   
@@ -2669,34 +2697,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../Modpacks/Other-Topics/Machine-Modification/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Machine Modification
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../../Modpacks/Other-Topics/Modular-Items/" class="md-nav__link">
         
   
@@ -2765,6 +2765,14 @@
       
         
           
+        
+      
+        
+      
+        
+      
+        
+      
         
       
         
@@ -2928,6 +2936,118 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../Modpacks/Examples/Example_Coil_Multiblock/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Example Coil Multiblock
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../Modpacks/Examples/Example_Steam_Multiblock/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Example Steam Multiblock
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../Modpacks/Examples/Example_Turbine/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Example Turbine
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../Modpacks/Examples/Greenhouse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Greenhouse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../Modpacks/Examples/Parallel-Hatch-Part/" class="md-nav__link">
         
   
@@ -3065,10 +3185,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_7_9" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_7_13" >
         
           
-          <label class="md-nav__link" for="__nav_3_7_9" id="__nav_3_7_9_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3_7_13" id="__nav_3_7_13_label" tabindex="0">
             
   
   
@@ -3086,8 +3206,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_7_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3_7_9">
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_7_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_7_13">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -5231,8 +5351,8 @@ The same layout drives two different UIs:</p>
 <li>the recipe viewer UI shown in recipe viewers.</li>
 </ul>
 <h2 id="from-java">From Java</h2>
-<p>In machine UIs, the layout is declared with <code>GTRecipeType::UI</code>, which takes a <code>Consumer&lt;GTRecipeTypeUILayout.Builder&gt;</code>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="n">GTRecipeType</span><span class="w"> </span><span class="n">CANNER_RECIPES</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">register</span><span class="p">(</span><span class="n">GTCEu</span><span class="p">.</span><span class="na">id</span><span class="p">(</span><span class="s">"canner"</span><span class="p">),</span><span class="w"> </span><span class="n">ELECTRIC</span><span class="p">)</span>
+<p>In machine UIs, the layout is declared with <code>GTRecipeTypeBuilder::UI</code>, which takes a <code>UnaryOperator&lt;GTRecipeTypeUILayout.Builder&gt;</code>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kd">final</span><span class="w"> </span><span class="n">GTRecipeTypeEntry</span><span class="w"> </span><span class="n">CANNER_RECIPES</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">REGISTRATE</span><span class="p">.</span><span class="na">recipeType</span><span class="p">(</span><span class="s">"canner"</span><span class="p">,</span><span class="w"> </span><span class="n">ELECTRIC</span><span class="p">)</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">        </span><span class="p">.</span><span class="na">setMaxIOSize</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span>
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">        </span><span class="p">.</span><span class="na">setEUIO</span><span class="p">(</span><span class="n">IO</span><span class="p">.</span><span class="na">IN</span><span class="p">)</span>
 <a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">        </span><span class="p">.</span><span class="na">UI</span><span class="p">(</span><span class="n">builder</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="n">builder</span><span class="p">.</span><span class="na">setProgressBar</span><span class="p">(</span><span class="n">GTGuiTextures</span><span class="p">.</span><span class="na">PROGRESS_CANNER</span><span class="p">)</span>
@@ -5241,7 +5361,8 @@ The same layout drives two different UIs:</p>
 <a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="w">                </span><span class="p">.</span><span class="na">setItemSlotOverlay</span><span class="p">(</span><span class="n">IO</span><span class="p">.</span><span class="na">OUT</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">GTGuiTextures</span><span class="p">.</span><span class="na">CANISTER_OVERLAY</span><span class="p">)</span>
 <a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="w">                </span><span class="p">.</span><span class="na">setFluidSlotOverlay</span><span class="p">(</span><span class="n">IO</span><span class="p">.</span><span class="na">IN</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">GTGuiTextures</span><span class="p">.</span><span class="na">DARK_CANISTER_OVERLAY</span><span class="p">)</span>
 <a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="w">                </span><span class="p">.</span><span class="na">setFluidSlotOverlay</span><span class="p">(</span><span class="n">IO</span><span class="p">.</span><span class="na">OUT</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">GTGuiTextures</span><span class="p">.</span><span class="na">DARK_CANISTER_OVERLAY</span><span class="p">))</span>
-<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">        </span><span class="p">.</span><span class="na">setSound</span><span class="p">(</span><span class="n">GTSoundEntries</span><span class="p">.</span><span class="na">BATH</span><span class="p">);</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="w">        </span><span class="p">.</span><span class="na">setSound</span><span class="p">(</span><span class="n">GTSoundEntries</span><span class="p">.</span><span class="na">BATH</span><span class="p">)</span>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="w">        </span><span class="p">.</span><span class="na">register</span><span class="p">();</span>
 </code></pre></div>
 <p>Every recipe type starts with a default layout, so <code>UI</code> is only needed when you want to change
 something. Left alone, a type draws with the <code>PROGRESS_ARROW</code> progress bar, no slot overlays, and item
@@ -5288,7 +5409,7 @@ computation, the recipe viewer picks those lines up too.</p>
 </tbody>
 </table>
 <p>The item and fluid methods are shorthands for the two generic ones.</p>
-<p>Overlay textures come from <a href="https://github.com/GregTechCEu/GregTech-Modern/blob/1.20.1/src/main/java/com/gregtechceu/gtceu/common/mui/GTGuiTextures.java">GTGuiTextures</a>
+<p>Overlay textures come from <a href="https://github.com/GregTechCEu/GregTech-Modern/blob/1.21/src/main/java/com/gregtechceu/gtceu/common/mui/GTGuiTextures.java">GTGuiTextures</a>
 and are <code>UITexture</code>s.</p>
 <h2 id="progress-bars">Progress bars</h2>
 <p><code>setProgressBar</code> takes a <code>ProgressBarTextureSet</code>, which bundles the texture, its size and its fill
@@ -5493,15 +5614,15 @@ the tier the recipe is currently being previewed at, which the recipe viewer's t
 <a id="__codelineno-11-14" name="__codelineno-11-14" href="#__codelineno-11-14"></a><span class="w">                </span><span class="p">}))</span>
 </code></pre></div>
 <h2 id="replacing-the-whole-layout">Replacing the whole layout</h2>
-<p><code>customRecipeTypeUI(Function&lt;GTRecipe, Flow&gt;)</code> replaces the generated input/progress/output row
-outright and returns your own <code>Flow</code>. This overrides the grid builders, the recipe viewer capability
+<p><code>customRecipeTypeUI((recipeWidget, layout, recipe) -&gt; ...)</code> replaces the generated input/progress/output row
+outright and returns your own <code>ParentWidget</code>. This overrides the grid builders, the recipe viewer capability
 layout builders and the progress bar for that recipe type, so only use it when the standard
 three-column shape does not fit.</p>
 <h2 id="in-kubejs">In KubeJS</h2>
 <p>KubeJS scripts do not build or touch widgets directly. <code>GTRecipeTypeBuilder</code>
 exposes the common options as plain builder methods instead:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="nx">GTCEuStartupEvents</span><span class="p">.</span><span class="nx">registry</span><span class="p">(</span><span class="s1">'gtceu:recipe_type'</span><span class="p">,</span><span class="w"> </span><span class="nx">event</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="w">    </span><span class="nx">event</span><span class="p">.</span><span class="nx">create</span><span class="p">(</span><span class="s1">'test_recipe_type'</span><span class="p">)</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="nx">GTCEuStartupEvents</span><span class="p">.</span><span class="nx">registry</span><span class="p">(</span><span class="s1">'minecraft:recipe_type'</span><span class="p">,</span><span class="w"> </span><span class="nx">event</span><span class="w"> </span><span class="p">=&gt;</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="w">    </span><span class="nx">event</span><span class="p">.</span><span class="nx">create</span><span class="p">(</span><span class="s1">'test_recipe_type'</span><span class="p">,</span><span class="w"> </span><span class="s1">'machine'</span><span class="p">)</span>
 <a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="w">        </span><span class="p">.</span><span class="nx">category</span><span class="p">(</span><span class="s1">'test'</span><span class="p">)</span>
 <a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="w">        </span><span class="p">.</span><span class="nx">setEUIO</span><span class="p">(</span><span class="s1">'in'</span><span class="p">)</span>
 <a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="w">        </span><span class="p">.</span><span class="nx">setMaxIOSize</span><span class="p">(</span><span class="mf">3</span><span class="p">,</span><span class="w"> </span><span class="mf">3</span><span class="p">,</span><span class="w"> </span><span class="mf">3</span><span class="p">,</span><span class="w"> </span><span class="mf">3</span><span class="p">)</span>
