@@ -1,5 +1,6 @@
 package com.gregtechceu.gtceu.regression;
 
+import com.gregtechceu.gtceu.api.mui.MultiblockSchemaInfo;
 import com.gregtechceu.gtceu.api.multiblock.MultiPredicate;
 import com.gregtechceu.gtceu.api.multiblock.Predicates;
 import com.gregtechceu.gtceu.api.multiblock.pattern.ExpandablePattern;
@@ -8,6 +9,7 @@ import com.gregtechceu.gtceu.api.multiblock.predicates.PredicateBuilder;
 import com.gregtechceu.gtceu.api.multiblock.util.AbstractStructureHelper;
 import com.gregtechceu.gtceu.api.multiblock.util.BlockInfo;
 import com.gregtechceu.gtceu.api.multiblock.util.RelativeDirection;
+import com.gregtechceu.gtceu.common.data.machines.GTMultiMachines;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -39,8 +41,9 @@ public class PredicateApiCompatTest {
                 (pos, bounds) -> pos.equals(BlockPos.ZERO) ? 'X' : ' ', symbols,
                 new RelativeDirection[] { RelativeDirection.RIGHT, RelativeDirection.UP, RelativeDirection.BACK });
         var preview = new LinkedHashMap<BlockPos, BlockInfo>();
+        var schema = new MultiblockSchemaInfo(GTMultiMachines.CLEANROOM.get());
         AbstractStructureHelper.expandable(IntArrayList.of(1, 1, 1, 1, 1, 1))
-                .populate(preview, pattern, null, Direction.NORTH, Direction.UP, false);
+                .populate(schema, preview, pattern, null, Direction.NORTH, Direction.UP, false);
         helper.assertTrue(preview.size() == 1 && preview.get(BlockPos.ZERO).getBlockState().is(Blocks.STONE),
                 "Expandable preview treated unmapped corners as required blocks");
         helper.succeed();

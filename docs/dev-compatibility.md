@@ -19,14 +19,11 @@ temporary; the current implementation must work independently of legacy bridges.
 | `legacy-aoe` | `api/item/datacomponents/compat/LegacyAoECompat.java` reads the `column/row/layer` object from builds before upstream `70db06c48`. | When those development saves are retired or migrated, replace the `LegacyAoECompat.withLegacyRead(...)` hook in `AoESymmetrical.CODEC` with its argument, remove the import, delete the compatibility class and `LegacyAoECompatTest`. Retain both current codecs and `UpstreamMergeTest`. |
 | `boiler-fuel-cache` | Deprecated, unused `SteamSolidBoilerMachine.FUEL_CACHE` preserves an old public field. | When dependent development addons have been rebuilt, delete the field and its Item/fastutil imports. The stack-aware fuel check and boiler tests remain unchanged. |
 
-## Dependency patch retirement
+## Recipe viewer dependencies
 
-The JEI 19.57 ModularUI patch targets the supported dependency API; it does not
-provide a fallback to older JEI. It is already isolated under `patches/modularui`
-and `scripts/build_modularui.py`. When an upstream ModularUI release includes all
-these fixes, update `gradle/forge.versions.toml`, remove the script invocation from
-`.github/actions/build_setup/action.yml`, then remove the patch and build script.
-Verify JEI loading, multiblock viewport position, scaling and mouse interaction.
+The upstream 1.21 dependencies now provide JEI slot handling and schematic
+placement using the GUI drawing matrix. Build with the versions in
+`gradle/forge.versions.toml`. The previous local ModularUI build is obsolete.
 
 Cache synchronization, registry ownership checks, recipe registration, correct
 fuel handling and disconnected-input guards are correctness fixes. Their

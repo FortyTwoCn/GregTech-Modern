@@ -1,11 +1,18 @@
 # 1.21 compatibility fixes
 
-Upstream `GregTechCEu/GregTech-Modern:1.21` was merged through
-`3a1493f10` (eleven commits after `17e17006f`). The prior JEI 19.57,
-schematic preview, registry ordering and disconnected key-sync fixes are retained.
-See `patches/modularui/README.md` for the required dependency preparation step.
-Temporary backward compatibility and removal instructions are tracked separately
-in `docs/dev-compatibility.md`.
+## 2026-12-27 upstream merge
+
+This fork tracks `GregTechCEu/GregTech-Modern:1.21` through `b1ed1e71a`.
+It uses the upstream JEI 19.70.0.469 and ModularUI 3.3.1-SNAPSHOT dependencies.
+Gradle resolves both directly. The old JEI 19.57 patch and its local build step
+have been retired. When testing a client, check the multiblock preview at
+different GUI scales and verify that the block under the cursor is highlighted.
+
+Material cache synchronization now covers the item, block and fluid paths in
+`DynamicTagHandler`. Addon predicate compatibility and disconnected key handling
+are still needed. See `docs/dev-compatibility.md` for temporary bridges.
+
+## Earlier merges
 
 The 2026-09-28 merge adds `e8a86525d` (host-rock-aware ore recipe ingredients for
 Almost Unified) and `70db06c48` (AOE components and configuration UI). Regression
@@ -65,9 +72,9 @@ missing definitions are also skipped on save.
 
 ## Upstream Jade display correction
 
-The merged zero-amount fluid display path must only apply to empty locked quantum
-tanks. Nonempty quantum tanks continue to report their actual long-valued stored
-amount rather than the zero-value placeholder.
+Jade uses the upstream empty-tank flag and infinite capacity display for creative
+tanks. A filled quantum tank holds a sample stack of one bucket, so the provider
+reads the actual 64-bit amount from `getStoredAmount()`.
 
 ## Regression checks
 
@@ -88,7 +95,7 @@ Restoring only the old getMaterialEntry(ItemLike) method made this test fail wit
 Index -1 out of bounds for length 2049; the synchronized implementation passed
 alongside the five existing regression tests on 2026-09-28.
 
-With JDK 21 and the patched ModularUI installed in Maven local:
+Run the checks with JDK 21.
 
 ```sh
 ./gradlew runGameTestServer -PgameTestNamespaces=gtceu_regression

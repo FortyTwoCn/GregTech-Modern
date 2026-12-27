@@ -7,6 +7,7 @@ import com.gregtechceu.gtceu.api.data.chemical.ChemicalHelper;
 import com.gregtechceu.gtceu.api.data.tag.TagPrefix;
 import com.gregtechceu.gtceu.api.machine.multiblock.MultiblockControllerMachine;
 import com.gregtechceu.gtceu.api.machine.multiblock.PartAbility;
+import com.gregtechceu.gtceu.api.mui.MultiblockSchemaInfo;
 import com.gregtechceu.gtceu.api.multiblock.pattern.BlockPattern;
 import com.gregtechceu.gtceu.api.multiblock.pattern.PatternState;
 import com.gregtechceu.gtceu.api.multiblock.util.AbstractStructureHelper;
@@ -59,7 +60,7 @@ public class UpstreamMachineRecipeTest {
     @GameTest(template = "empty_5x5")
     public static void welderAndSpoolerCraftingRecipesExist(GameTestHelper helper) {
         var manager = helper.getLevel().getRecipeManager();
-        for (var machines : List.of(GTMachines.WELDER, GTMachines.SPOOLING)) {
+        for (var machines : List.of(GTMachines.WELDER, GTMachines.SPOOLER)) {
             for (int tier = GTValues.LV; tier <= GTValues.UV; tier++) {
                 var machine = machines[tier];
                 helper.assertTrue(machine != null, "Expected a machine at tier " + tier);
@@ -105,8 +106,9 @@ public class UpstreamMachineRecipeTest {
             repeats.put(i, pattern.getSlices()[i].getMinRepeats());
         }
         var structure = new HashMap<BlockPos, BlockInfo>();
+        var schema = new MultiblockSchemaInfo(GCYMMachines.LARGE_SPOOLER.get());
         AbstractStructureHelper.blockPattern(repeats)
-                .populate(structure, pattern, null, Direction.NORTH, Direction.UP, false);
+                .populate(schema, structure, pattern, null, Direction.NORTH, Direction.UP, false);
         var energy = structure.entrySet().stream()
                 .filter(entry -> PartAbility.INPUT_ENERGY.isApplicable(entry.getValue().getBlockState().getBlock()))
                 .toList();
