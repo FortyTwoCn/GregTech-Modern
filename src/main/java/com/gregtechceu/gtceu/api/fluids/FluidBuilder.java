@@ -10,6 +10,7 @@ import com.gregtechceu.gtceu.api.fluids.store.FluidStorageKey;
 import com.gregtechceu.gtceu.api.fluids.store.FluidStorageKeys;
 import com.gregtechceu.gtceu.api.registry.registrate.GTClientFluidTypeExtensions;
 import com.gregtechceu.gtceu.api.registry.registrate.GTRegistrate;
+import com.gregtechceu.gtceu.client.ClientRegistrationCallbacks;
 import com.gregtechceu.gtceu.common.block.MaterialFluidBlock;
 import com.gregtechceu.gtceu.common.item.GTBucketItem;
 import com.gregtechceu.gtceu.utils.GTUtil;
@@ -18,7 +19,6 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.material.Fluid;
-import net.neoforged.neoforge.client.extensions.common.IClientFluidTypeExtensions;
 import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
 import net.neoforged.neoforge.common.SoundActions;
 import net.neoforged.neoforge.fluids.BaseFlowingFluid;
@@ -298,10 +298,7 @@ public class FluidBuilder {
             builder.block(MaterialFluidBlock::new)
                     .setData(ProviderType.LANG, NonNullBiConsumer.noop())
                     .properties(p -> p.mapColor(GTUtil.determineMapColor(material.getMaterialRGB())))
-                    .color(() -> () -> (state, level, pos, index) -> {
-                        return IClientFluidTypeExtensions.of(state.getFluidState())
-                                .getTintColor(state.getFluidState(), level, pos);
-                    })
+                    .color(() -> ClientRegistrationCallbacks.fluidBlock())
                     .setData(ProviderType.LANG, NonNullBiConsumer.noop())
                     .register();
         } else {
@@ -312,7 +309,7 @@ public class FluidBuilder {
                     .properties(p -> p.craftRemainder(Items.BUCKET).stacksTo(1))
                     .setData(ProviderType.LANG, NonNullBiConsumer.noop())
                     .setData(ProviderType.ITEM_MODEL, NonNullBiConsumer.noop())
-                    .color(() -> () -> GTBucketItem::color)
+                    .color(() -> ClientRegistrationCallbacks.bucket())
                     .register();
         } else {
             builder.noBucket();

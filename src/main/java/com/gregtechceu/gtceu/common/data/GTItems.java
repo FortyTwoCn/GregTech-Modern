@@ -21,6 +21,7 @@ import com.gregtechceu.gtceu.api.item.component.*;
 import com.gregtechceu.gtceu.api.item.component.prospector.ProspectorMode;
 import com.gregtechceu.gtceu.api.registry.registrate.GTRegistrate;
 import com.gregtechceu.gtceu.api.registry.registrate.entry.MaterialRegistryEntry;
+import com.gregtechceu.gtceu.client.ClientRegistrationCallbacks;
 import com.gregtechceu.gtceu.common.cover.ConveyorCover;
 import com.gregtechceu.gtceu.common.cover.InfiniteWaterCover;
 import com.gregtechceu.gtceu.common.cover.PumpCover;
@@ -2058,7 +2059,7 @@ public class GTItems {
                         .end();
             })
             .onRegister(modelPredicate(NanoSaberBehavior.OVERRIDE_KEY_LOCATION,
-                    () -> () -> (stack, level, entity, layer) -> NanoSaberBehavior.isItemActive(stack) ? 1.0f : 0.0f))
+                    stack -> NanoSaberBehavior.isItemActive(stack) ? 1.0f : 0.0f))
             .register();
 
     public static ItemEntry<ComponentItem> PROSPECTOR_LV = REGISTRATE.item("prospector.lv", ComponentItem::new)
@@ -2616,7 +2617,7 @@ public class GTItems {
                                                                      StackProperty property) {
         return item -> {
             if (GTCEu.isClientSide()) {
-                ItemProperties.register(item, predicate, (itemStack, c, l, i) -> property.apply(itemStack));
+                ClientRegistrationCallbacks.registerProperty(item, predicate, property);
             }
         };
     }

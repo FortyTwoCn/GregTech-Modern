@@ -9,13 +9,13 @@ import com.gregtechceu.gtceu.api.data.chemical.material.properties.ToolProperty;
 import com.gregtechceu.gtceu.api.data.chemical.material.stack.MaterialEntry;
 import com.gregtechceu.gtceu.api.data.tag.TagPrefix;
 import com.gregtechceu.gtceu.api.item.IGTTool;
-import com.gregtechceu.gtceu.api.item.TagPrefixItem;
 import com.gregtechceu.gtceu.api.item.datacomponents.ToolBehaviors;
 import com.gregtechceu.gtceu.api.item.tool.GTToolType;
 import com.gregtechceu.gtceu.api.item.tool.IGTToolDefinition;
 import com.gregtechceu.gtceu.api.item.tool.MaterialToolTier;
 import com.gregtechceu.gtceu.api.registry.GTRegistries;
 import com.gregtechceu.gtceu.api.registry.registrate.GTRegistrate;
+import com.gregtechceu.gtceu.client.ClientRegistrationCallbacks;
 import com.gregtechceu.gtceu.common.data.item.GTDataComponents;
 import com.gregtechceu.gtceu.common.item.armor.GTArmorItem;
 import com.gregtechceu.gtceu.common.item.datacomponents.ResolvableItemEnchantments;
@@ -119,7 +119,7 @@ public class GTMaterialItems {
                 .transform(GTItems.unificationItem(tagPrefix, material))
                 .properties(p -> p.stacksTo(tagPrefix.maxStackSize()))
                 .model(NonNullBiConsumer.noop())
-                .color(() -> () -> TagPrefixItem.tintColor(material))
+                .color(() -> ClientRegistrationCallbacks.materialItem(material))
                 .onRegister(GTItems::cauldronInteraction)
                 .register());
     }
@@ -231,7 +231,7 @@ public class GTMaterialItems {
                 })
                 .setData(ProviderType.LANG, NonNullBiConsumer.noop())
                 .model(NonNullBiConsumer.noop())
-                .color(() -> () -> IGTTool::tintColor)
+                .color(() -> ClientRegistrationCallbacks.tool())
                 .register());
         // spotless:on
     }
@@ -272,7 +272,7 @@ public class GTMaterialItems {
                                 fallbackColor);
                     }
                 })
-                .color(() -> () -> TagPrefixItem.tintColor(material))
+                .color(() -> ClientRegistrationCallbacks.materialItem(material))
                 .register());
     }
 }

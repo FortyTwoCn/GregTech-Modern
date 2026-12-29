@@ -33,6 +33,7 @@ import com.gregtechceu.gtceu.api.registry.registrate.builder.MultiblockMachineBu
 import com.gregtechceu.gtceu.api.registry.registrate.entry.GTRecipeTypeEntry;
 import com.gregtechceu.gtceu.api.registry.registrate.entry.MachineEntry;
 import com.gregtechceu.gtceu.api.registry.registrate.entry.MaterialRegistryEntry;
+import com.gregtechceu.gtceu.client.ClientRegistrationCallbacks;
 import com.gregtechceu.gtceu.client.renderer.machine.*;
 import com.gregtechceu.gtceu.common.block.BoilerFireboxType;
 import com.gregtechceu.gtceu.common.data.GTMaterials;
@@ -210,12 +211,7 @@ public class GTMachineUtils {
                 (holder, tier) -> new TransformerMachine(holder, tier, baseAmp),
                 (tier, builder) -> builder
                         .rotationState(RotationState.ALL)
-                        .item().color(() -> () -> (itemStack, index) -> switch (index) {
-                            case 1 -> ConfigHolder.INSTANCE.client.getDefaultPaintingColor();
-                            case 2 -> VC[tier + 1];
-                            case 3 -> VC[tier];
-                            default -> -1;
-                        }).build()
+                        .item().color(() -> ClientRegistrationCallbacks.transformer(tier)).build()
                         .modelProperty(GTMachineModelProperties.IS_TRANSFORM_UP, false)
                         .model(createTransformerModel(baseAmp))
                         .lang("%s %sTransformer".formatted(VCF[tier] + VOLTAGE_NAMES[tier] + ChatFormatting.RESET,
@@ -434,7 +430,7 @@ public class GTMachineUtils {
                 .modelProperty(GTMachineModelProperties.IS_TAPED, false)
                 .model(GTMachineModels.createCrateModel(wooden))
                 .paintingColor(() -> wooden ? 0xFFFFFF : material.getMaterialRGB())
-                .item().color(() -> () -> (s, t) -> wooden ? 0xFFFFFF : material.getMaterialRGB()).build()
+                .item().color(() -> ClientRegistrationCallbacks.container(wooden, material)).build()
                 .register();
     }
 
@@ -451,7 +447,7 @@ public class GTMachineUtils {
         return registrate
                 .machine(material.getName() + "_drum", info -> new DrumMachine(info, material.value(), capacity))
                 .item((holder, prop) -> DrumMachineItem.create(holder, prop, material.value()))
-                .color(() -> () -> (s, i) -> wooden ? 0xFFFFFF : material.getMaterialRGB())
+                .color(() -> ClientRegistrationCallbacks.container(wooden, material))
                 .build()
                 .lang(lang)
                 .rotationState(RotationState.NONE)
