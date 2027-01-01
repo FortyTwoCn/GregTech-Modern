@@ -103,6 +103,11 @@ public class MutableSchema implements ISchema {
         return center;
     }
 
+    // Earlier ModularUI 3.3.1 snapshots do not declare this method on ISchema.
+    public boolean containsPos(BlockPos pos) {
+        return blocks.containsKey(pos.asLong());
+    }
+
     @Override
     public @NotNull Iterator<Map.Entry<BlockPos, BlockState>> iterator() {
         return blocks.long2ReferenceEntrySet().stream()
